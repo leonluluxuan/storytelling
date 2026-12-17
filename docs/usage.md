@@ -8,6 +8,7 @@
 | --- | --- |
 | 16:9 的人物窗、网页和工作流转场 | 从 [横屏转场模板](../library/landscape/transitions.md) 选一个 M 编号，再从 [特效组件](../library/landscape/effects.md) 选需要组合的 E 编号。 |
 | 16:9 的完整拆解 | 在 [逐镜动画指令](../library/landscape/shot-by-shot.md) 按 S 编号找口播节点，结合 [录屏动作](../library/landscape/screen-recording.md) 和 [关键帧对照](../library/landscape/keyframes.md) 看详细动作。 |
+| 16:9 的长口播、概念图解和录屏证据 | 查 [横屏样片 H01](../library/landscape/samples/H01.md)，看六宫格章节、人物换位、图解搭建和录屏窗口的逐镜指令。 |
 | 9:16 的软件操作、网页和终端讲解 | 先看 [竖屏通用录屏表](../library/portrait/README.md)，再按 [A 风格](../library/portrait/a/README.md) 选定一支样片。V04 的黑底是 A 内的软件演示变体。 |
 | 9:16 的纯口播、概念或框架讲解 | 从 [B 风格](../library/portrait/b/README.md) 的「只有口播时」选一个表达动作，再看 V06–V09 的同类分镜。V01 单独提供深底绿荧光排行榜和技术讲解参考。 |
 

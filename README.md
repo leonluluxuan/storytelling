@@ -6,6 +6,7 @@
 | --- | --- |
 | 全库索引 | [动画库目录](library/README.md) |
 | 横屏 16:9 | [转场、特效、逐镜分镜、录屏与关键帧](library/landscape/README.md) |
+| 横屏样片 H01 | [六种增长方式 · 逐镜动效与参考帧](library/landscape/samples/H01.md) |
 | 竖屏 9:16 | [构图、GitHub 录屏与风格入口](library/portrait/README.md) |
 | 竖屏 A 风格 | [浅色系 V02–V05](library/portrait/a/README.md) |
 | 竖屏 B 风格 | [深色系 V01、V06–V09，含纯口播图解和字体规则](library/portrait/b/README.md) |
